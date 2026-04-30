@@ -1,0 +1,55 @@
+{
+  "timestamp": "2026-04-30T01:28:08.612Z",
+  "results": [
+    {
+      "ticker": "NVDA",
+      "price": 209.25,
+      "rsi": 64.07,
+      "ema9": 207.43,
+      "aboveEMA": true,
+      "volumeRatio": 0.79,
+      "score": 2,
+      "recommendation": "WATCH"
+    },
+    {
+      "ticker": "CNQ.TO",
+      "price": 64.63,
+      "rsi": 52.9,
+      "ema9": 61.77,
+      "aboveEMA": true,
+      "volumeRatio": 0.49,
+      "score": 2,
+      "recommendation": "WATCH"
+    },
+    {
+      "ticker": "AAPL",
+      "price": 270.17,
+      "rsi": 58.75,
+      "ema9": 270.4,
+      "aboveEMA": false,
+      "volumeRatio": 0.59,
+      "score": 1,
+      "recommendation": "SKIP"
+    },
+    {
+      "ticker": "TD.TO",
+      "price": 142.93,
+      "rsi": 63.04,
+      "ema9": 143.79,
+      "aboveEMA": false,
+      "volumeRatio": 1.36,
+      "score": 1,
+      "recommendation": "SKIP"
+    },
+    {
+      "ticker": "SHOP.TO",
+      "price": 166.06,
+      "rsi": 45.26,
+      "ema9": 172.29,
+      "aboveEMA": false,
+      "volumeRatio": 0.94,
+      "score": 0,
+      "recommendation": "SKIP"
+    }
+  ]
+}

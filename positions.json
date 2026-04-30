@@ -1,0 +1,9 @@
+[
+  {
+    "ticker": "AAPL",
+    "entry": 210,
+    "stop": 199.5,
+    "target": 230,
+    "dateAdded": "2026-04-30T01:22:45.744Z"
+  }
+]
